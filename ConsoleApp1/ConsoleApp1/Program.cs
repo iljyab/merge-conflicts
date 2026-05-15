@@ -3,5 +3,5 @@ Console.WriteLine("Hello, World!");
 
 void PrintValue1()
 {
-    Console.WriteLine(MyEnum.Value1);
+    
 }
