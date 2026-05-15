@@ -5,3 +5,9 @@ void PrintValue1()
 {
     Console.WriteLine(MyEnum.Value1);
 }
+
+void PrintValue3()
+{
+    Console.WriteLine(MyEnum.Value3);
+}
+
